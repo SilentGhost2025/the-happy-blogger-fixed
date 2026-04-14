@@ -1,0 +1,16 @@
+# Ignore backend — not needed for frontend image build
+backend/
+
+# Ignore node_modules — npm ci will install fresh
+node_modules/
+
+# Ignore local build output
+dist/
+
+# Git
+.git/
+.gitignore
+
+# Misc
+*.md
+README.md
